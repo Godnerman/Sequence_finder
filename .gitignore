@@ -1,0 +1,5 @@
+bin/
+obj/
+*.o
+*.exe
+find_DNAstring
